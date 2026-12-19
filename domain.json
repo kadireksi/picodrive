@@ -169,7 +169,7 @@
   {
     "id": "dizipal",
     "name": "DiziPal",
-    "baseUrl": "https://dizipalorjinal32.com",
+    "baseUrl": "https://dizipalorjinal33.com",
     "tvType": [
       "TvSeries",
       "Movie"
@@ -237,7 +237,7 @@
   {
     "id": "hdfc",
     "name": "HDFC",
-    "baseUrl": "https://www.hdfilmcehennemi.nl",
+    "baseUrl": "https://www.hdfilmcehennemi.ws",
     "tvType": [
       "TvSeries",
       "Movie"
@@ -251,7 +251,7 @@
   {
     "id": "hdfilmcehennemi",
     "name": "HDFilmCehennemi",
-    "baseUrl": "https://www.hdfilmcehennemi.nl",
+    "baseUrl": "https://www.hdfilmcehennemi.ws",
     "tvType": [
       "TvSeries",
       "Movie"
