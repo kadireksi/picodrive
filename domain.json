@@ -237,7 +237,7 @@
   {
     "id": "hdfc",
     "name": "HDFC",
-    "baseUrl": "https://www.hdfilmcehennemi.ws",
+    "baseUrl": "https://www.hdfilmcehennemi.is",
     "tvType": [
       "TvSeries",
       "Movie"
@@ -251,7 +251,7 @@
   {
     "id": "hdfilmcehennemi",
     "name": "HDFilmCehennemi",
-    "baseUrl": "https://www.hdfilmcehennemi.ws",
+    "baseUrl": "https://www.hdfilmcehennemi.is",
     "tvType": [
       "TvSeries",
       "Movie"
