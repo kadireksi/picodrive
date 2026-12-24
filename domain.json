@@ -127,7 +127,7 @@
   {
     "id": "dizifilm",
     "name": "DiziFilm",
-    "baseUrl": "https://dizifilmizle.to",
+    "baseUrl": "https://dizifilmizle.cc",
     "tvType": [
       "TvSeries",
       "Movie"
@@ -183,7 +183,7 @@
   {
     "id": "dizipalx",
     "name": "DiziPalX",
-    "baseUrl": "https://dizipal1610.com",
+    "baseUrl": "https://dizipal1611.com",
     "tvType": [
       "TvSeries",
       "Movie"
